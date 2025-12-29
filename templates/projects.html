@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>my-site</title>
+
+  <meta name="description"
+        content="Personal website of Uday Prakash">
+
+  <link rel="stylesheet"
+        href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+
+<body>
+
+  <!-- Navigation -->
+  <header>
+    <nav>
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/about">About</a></li>
+        <li><a href="/topics">Topics</a></li>
+        <li><a href="/projects">Projects</a></li>
+        <li><a href="/contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    
+<section>
+  <h1>Projects</h1>
+
+  <article>
+    <h2>Project Scaffolder</h2>
+    <p>
+      A cloud-native scaffolding tool that generates
+      production-ready project structures using templates
+      and optional AI-assisted content.
+    </p>
+  </article>
+
+  <article>
+    <h2>Personal Website</h2>
+    <p>
+      This website itself — built using Flask and deployed
+      on Google Cloud Run.
+    </p>
+  </article>
+
+  <p>
+    More projects will be added as they evolve.
+  </p>
+</section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Uday Prakash. All rights reserved.</p>
+  </footer>
+
+  <!-- Global JS -->
+  <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+
+</body>
+</html>

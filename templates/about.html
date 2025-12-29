@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>About | my-site</title>
+
+  <meta name="description"
+        content="
+About Uday Prakash — background, interests, and professional focus.
+">
+
+  <link rel="stylesheet"
+        href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+
+<body>
+
+  <!-- Navigation -->
+  <header>
+    <nav>
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/about">About</a></li>
+        <li><a href="/topics">Topics</a></li>
+        <li><a href="/projects">Projects</a></li>
+        <li><a href="/contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    
+{% extends "base.html" %}
+{% block content %}
+<h1>About Me</h1>
+<pre>{{ content }}</pre>
+{% endblock %}
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Uday Prakash. All rights reserved.</p>
+  </footer>
+
+  <!-- Global JS -->
+  <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+
+</body>
+</html>
